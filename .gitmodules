@@ -1,0 +1,9 @@
+[submodule "models/resnet-gru"]
+	path = models/resnet-gru
+	url = https://github.com/busrssari/scoliosis-detection-frame-based-model.git
+[submodule "models/sconet-transfer-learning"]
+	path = models/sconet-transfer-learning
+	url = https://github.com/busrssari/OpenGait-Finetune-Model.git
+[submodule "visualization-interface"]
+	path = visualization-interface
+	url = https://github.com/busrssari/scoliosis-detection-web.git
